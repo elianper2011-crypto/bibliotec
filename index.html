@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>📚 Biblioteca: Mentes Creativas de 9nos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>📚 Biblioteca: Mentes Creativas de 9nos</h1>
+      <p class="subtitle">Comparte tus proyectos y aprende de los demás.</p>
+    </header>
+
+    <form id="uploadForm" autocomplete="off" novalidate>
+      <label>
+        Nombre del estudiante
+        <input type="text" id="studentName" name="studentName" required />
+      </label>
+
+      <label>
+        Materia
+        <input type="text" id="subject" name="subject" required />
+      </label>
+
+      <label>
+        Enlace del trabajo
+        <input type="url" id="projectLink" name="projectLink" required placeholder="https://..." />
+      </label>
+
+      <label>
+        Contraseña
+        <input type="password" id="password" name="password" required />
+      </label>
+
+      <button id="submitBtn" type="submit">Subir trabajo</button>
+      <div id="message" aria-live="polite" class="message"></div>
+    </form>
+
+    <section class="table-section">
+      <h2>Trabajos compartidos</h2>
+      <div class="iframe-wrap">
+        <iframe id="sheetFrame" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRSzLogq8JGSLo-Z9UvsEMcr4SlcYjcQDUZCqUX5V-UT7iugGcZUfcqhWrfQud38lj_7NikaOkXydUJ/pubhtml?widget=true&amp;headers=true" frameborder="0" loading="lazy"></iframe>
+      </div>
+    </section>
+
+    <footer class="small">© Biblioteca digital — Mentes Creativas de 9nos</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
